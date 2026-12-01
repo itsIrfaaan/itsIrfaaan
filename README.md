@@ -31,7 +31,13 @@ I'm always curious to explore new concepts, learn new skills, and build somethin
 
 
 
-\
+# 🌐 Social Media
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=plastic&logo=instagram&logoColor=white)](https://www.instagram.com/irfan.in_17/)
+
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=plastic&logo=facebook&logoColor=white)](https://www.facebook.com/myselfmdirfan)
+
+[![Behance](https://img.shields.io/badge/Behance-1769FF?style=plastic&logo=behance&logoColor=white)](https://www.behance.net/myselfirfan)
 
 
 ---
